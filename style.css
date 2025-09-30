@@ -1,0 +1,51 @@
+body {
+    background-color: #b92828;
+}
+
+/* lE DAMOS COLOR AZUL A TODOS LOS H1 Y AUMENTA TAMAÑO DE FUENTE*/
+h1 {
+    color: blue;
+    font-size: 28px;
+}
+
+.card {
+    padding: 16px;
+    border: 1px solid blue;
+}
+
+#hero {
+    min-height: 300px;
+    text-align: center;
+}
+
+input[type="text"] {
+    padding: 15px;
+    border: 5px solid red;
+    text-align: center;
+}
+.panel {
+    background-color: rgb(240,240,255);
+    color: rgba(0,0,0,0.7);
+}
+.mi-boton {
+    background-color: hsl(200, 70%, 50%); /* color de fondo azul */
+    color: white;                          /* color del texto */
+    padding: 10px 20px;                    /* espacio dentro del botón */
+    border: none;                          /* sin borde por defecto */
+    border-radius: 8px;                    /* esquinas redondeadas */
+    cursor: pointer;                       /* cambia el cursor al pasar por encima */
+    font-size: 16px;                        /* tamaño del texto */
+}
+
+/* Efecto al pasar el ratón */
+.mi-boton:hover {
+    background-color: hsl(200, 70%, 40%); /* un azul un poco más oscuro */
+}
+
+.mi-boton2{
+    background-color: hsl(210, 90%, 56%);
+}
+.mi-boton2:hover{
+    background-color: hsla(210, 90%, 46%, 0.95);
+    cursor: pointer;
+}
